@@ -70,7 +70,7 @@ int main() {
     fclose(fp);
     return 0;
 }
-
+```
 
 ```
 t1 = a + b
@@ -80,7 +80,8 @@ t2 = t1 - c
 
 
 # OUTPUT
-<img width="859" height="452" alt="image" src="https://github.com/user-attachments/assets/de7b7b42-78a9-4fd9-b45c-00cbe53ebcf4" />
+<img width="714" height="413" alt="image" src="https://github.com/user-attachments/assets/7f424a56-65a0-4845-b7e3-d925e268eab6" />
+
 
 # Result
 The back end of the compiler is implemented successfully, and the output is verified.
